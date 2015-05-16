@@ -10,5 +10,5 @@ Make a larger amount of lines to be escaped use `###` *on their own line* before
         public static void main(String[] args) {
             System.out.println("YEA");
         }
-    }        <!-- Closing brackets are not parsed because the text is escaped -->
+    }       <!-- Closing brackets are not parsed because the text is escaped -->
     ###
