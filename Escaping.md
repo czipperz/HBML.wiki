@@ -1,7 +1,7 @@
 If you want to escape some text, you can do it in two ways. For a single line to be escaped, use `\-`:
 
     \- #maddox    <!-- #maddox                  -->
-    #maddox       <!-- <div id="maddox"> </div> -->
+    #maddox       <!-- <div id="maddox"></div>  -->
 
 Make a larger amount of lines to be escaped use `###` *on their own line* before and after the text to be unparsed:
 
